@@ -14,7 +14,9 @@ The dataset used for this analysis is the **Brazilian E-Commerce Public Dataset 
 
 ## ⚙️ Project Workflow
 Below is the data pipeline followed for this analysis:
-<img src="[https://github.com/user-attachments/assets/9d789090-3ddc-4114-8b41-81515709f2ce](https://github.com/user-attachments/assets/9d789090-3ddc-4114-8b41-81515709f2ce)" width="700" alt="Project Workflow">
+
+![Project Workflow](https://github.com/user-attachments/assets/9d789090-3ddc-4114-8b41-81515709f2ce)
+
 
 ## 🚀 Data Engineering Workflow
 The raw data was processed in several stages to ensure accuracy for the final dashboard:
